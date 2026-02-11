@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tourist Guide</title>
+</head>
+
+<body style="margin:0; font-family:Arial; background-color:pink;">
+
+<!-- Header -->
+<div style="background-color:#caf0f8; color:red; padding:20px; text-align:center;">
+    <h1 style="margin:0;">🌍 Tourist Guide 🌍 </h1>
+    <p style="margin:5px;">Explore the world with us</p>
+</div>
+
+<!-- Navigation -->
+<div style="background-color:#023e8a; padding:10px; text-align:center;">
+    <a href="#" style="color:white; text-decoration:none; margin:15px; font-size:18px;">Home</a>
+    <a href="#" style="color:white; text-decoration:none; margin:15px; font-size:18px;">Places</a>
+    <a href="#" style="color:white; text-decoration:none; margin:15px; font-size:18px;">Packages</a>
+    <a href="#" style="color:white; text-decoration:none; margin:15px; font-size:18px;">Contact</a>
+</div>
+
+<!-- Main Content -->
+<div style="padding:20px;">
+
+    <h2 style="color:#0077b6;">Popular Tourist Places</h2>
+
+    <div style="background-color:white; padding:15px; margin-bottom:15px; border-radius:10px;">
+        <h3>🏖 Goa</h3>
+        <p>Goa is famous for beautiful beaches, nightlife, and water sports.</p>
+    </div>
+
+    <div style="background-color:white; padding:15px; margin-bottom:15px; border-radius:10px;">
+        <h3>🕌 Taj Mahal</h3>
+        <p>Taj Mahal in Agra is one of the Seven Wonders of the World.</p>
+    </div>
+
+    <div style="background-color:white; padding:15px; margin-bottom:15px; border-radius:10px;">
+        <h3>🏔 Kashmir</h3>
+        <p>Kashmir is known for snow-covered mountains and beautiful valleys.</p>
+    </div>
+
+</div>
+
+<!-- Packages -->
+<div style="background-color:#caf0f8; padding:20px;">
+    <h2 style="text-align:center; color:#03045e;">Tour Packages</h2>
+
+    <div style="background-color:white; padding:15px; margin:10px; border-radius:10px;">
+        <p><b>Goa Package</b> – 3 Days – ₹15,000</p>
+    </div>
+
+    <div style="background-color:white; padding:15px; margin:10px; border-radius:10px;">
+        <p><b>Agra Package</b> – 2 Days – ₹8,000</p>
+    </div>
+
+    <div style="background-color:white; padding:15px; margin:10px; border-radius:10px;">
+        <p><b>Kashmir Package</b> – 5 Days – ₹25,000</p>
+    </div>
+</div>
+
+<!-- Contact -->
+<div style="padding:20px;">
+    <h2 style="color:#0077b6;">Contact Us</h2>
+    <p>Email: touristguide@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</div>
+
+<!-- Footer -->
+<div style="background-color:#03045e; color:white; text-align:center; padding:10px;">
+    <p>© 2026 Tourist Guide. All Rights Reserved.</p>
+</div>
+
+</body>
+</html>
